@@ -37,13 +37,13 @@ modules:
       - install -Dm644 desktop/icon.png /app/share/icons/hicolor/512x512/apps/jp.nonbili.noutube.png
     sources:
       - type: archive
-        url: https://github.com/nonbili/NouTube-Desktop/releases/download/v0.3.5/source.tar.gz
-        sha256: 2612cb6c96046b30c2d3c4daecd8bd96654972e0f5e9ff775af96a3e60994334
+        url: https://github.com/nonbili/NouTube-Desktop/releases/download/v0.3.6/source.tar.gz
+        sha256: 6163b587f5067c2d2911706304d2b00294a229ba52e8b294d310dfdc1acefe00
         strip-components: 0
 
       - type: archive
-        url: https://github.com/nonbili/NouTube-Desktop/releases/download/v0.3.5/node_modules-x64.tar.gz
-        sha256: ccf28138ec70099ad2d58afe7eb33ddea11c7e2eba6efb1f8554977d60727948
+        url: https://github.com/nonbili/NouTube-Desktop/releases/download/v0.3.6/node_modules-x64.tar.gz
+        sha256: cfb8da1e215aab5692c6a2423703ab4b9cfe971b4fea7abc1e85b8a56a523b75
         dest: node_modules
         only-arches: [x86_64]
 
@@ -61,8 +61,8 @@ modules:
         only-arches: [x86_64]
 
       - type: archive
-        url: https://github.com/nonbili/NouTube-Desktop/releases/download/v0.3.5/node_modules-arm64.tar.gz
-        sha256: 6cfe6ff72892247251fe19627b24868b39e9565f215a40a9b7cb6ff8a68751b6
+        url: https://github.com/nonbili/NouTube-Desktop/releases/download/v0.3.6/node_modules-arm64.tar.gz
+        sha256: aa188d798306789319d113dd98f8cca6761f228a4f210dc47c650fd0a3471dcd
         dest: node_modules
         only-arches: [aarch64]
 
